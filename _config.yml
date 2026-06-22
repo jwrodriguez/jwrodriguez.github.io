@@ -14,10 +14,6 @@ urls:
       url: /about
     - text: Blog
       url: /blog
-    - text: Gallery
-      url: /gallery
-    - text: Shop
-      url : /shop
     - text: Contact
       url : /contact
 
@@ -26,11 +22,12 @@ urls:
 
 author_logo: Headshot.png
 author: Joseph Rodriguez
-author_bio: Hi, my name is Joseph Rodriguez.
+author_bio: Hello! I'm Joseph Rodriguez, a Computer Science graduate with a passion for software development, computer graphics, and interactive technologies. Throughout my studies, I worked on projects ranging from web applications and database systems to virtual reality simulations developed in Unity. My experience includes programming in C#, Java, Python, and C++, as well as collaborating on team-based software projects using modern development tools and version control systems. One of my most rewarding experiences was contributing to a university-sponsored virtual reality research project, where I developed a Unity-based simulation used to study user engagement and flow states in VR environments. This project strengthened my interests in graphics programming, simulation development, and creating interactive experiences. I enjoy learning new technologies, solving challenging problems, and building software that combines technical functionality with a great user experience. I am currently seeking opportunities where I can continue growing as a software developer while contributing to meaningful projects. When I'm not coding, I enjoy exploring new technologies, gaming, and working on personal development projects.
+
 author_email: "Joey.Rodriguez113@yahoo.com"
 author_location: Overland Park, KS
 author_website_url: "jwrodriguez.dev"
-typewrite-text: devlopr is a jekyll framework built for developers. You can edit this in _config.yml file
+typewrite-text: This is my portfolio of academic and personal projects. Projects were built in various languages such as TS, C#.
 hero_cover_img: sample_cover.jpg # replace this for changing homepage cover (eg. try cover.jpeg). Image should be in /assets/img
 
 # Experiences
@@ -72,7 +69,7 @@ author_project_details:
 
 # social links
 #twitter_username: xplor4r
-github_username:  jwrodriuez
+github_username:  jwrodrgiuez
 #instagram_username: xplor4r
 # facebook_username: johndoe
 # linkedin_username: johndoe
